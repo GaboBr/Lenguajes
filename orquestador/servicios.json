@@ -1,0 +1,7 @@
+[
+  { "name": "pacientes", "path": "../microservicio-pacientes/server.js", "port": 3001 },
+  { "name": "medicos", "path": "../microservicio-medicos/server.js", "port": 3002 },
+  { "name": "citas", "path": "../microservicio-citas/server.js", "port": 3003 },
+  { "name": "pagos", "path": "../microservicio-pagos/server.js", "port": 3004 },
+  { "name": "notificaciones", "path": "../microservicio-notificaciones/server.js", "port": 3005 }
+]

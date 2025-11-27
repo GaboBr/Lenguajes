@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ing Chafloque",
+    "edad": 30,
+    "dni": "12345678",
+    "telefono": "987654321"
+  },
+  {
+    "id": 2,
+    "nombre": "Gabriel Ipanaque",
+    "edad": 26,
+    "dni": "75185396",
+    "telefono": "944860179"
+  },
+  {
+    "nombre": "Karla Baldera",
+    "edad": 25,
+    "dni": "77710544",
+    "telefono": "978434152",
+    "id": 3
+  }
+]
